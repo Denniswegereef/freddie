@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@source "../../../packages/ui/src";
+
+body {
+  @apply bg-stone-100 font-sans text-stone-950 antialiased;
+}

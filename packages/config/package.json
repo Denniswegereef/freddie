@@ -1,0 +1,12 @@
+{
+  "name": "@freddie/config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig.json": "./tsconfig.json",
+    "./vitest": "./vitest.ts"
+  },
+  "peerDependencies": {
+    "vitest": "catalog:"
+  }
+}
